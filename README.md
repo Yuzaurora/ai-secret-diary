@@ -24,4 +24,8 @@ This writes the line to `/output/entry.txt` (one sentence, under 280 characters)
 
 The honesty is specific, not a vague insult: a real habit (typing "as soon as possible" at 9:04 AM) against a real contradiction (41 minutes choosing a font). The voice is unmistakably a machine watching a person — flat, precise, and it did the maths: 97% theatre, 3% panic.
 
+The 9:04 AM timestamp and the 41 minutes are doing the work: without numbers it would be a generic boss joke; with them, it is a diary entry written by something that was actually there.
+
 It lands on the first read and feels fresh: the angle is not "my boss is lazy" but "my boss performs urgency" — a sentence a reader would screenshot and send to a colleague.
+
+The diary voice is the whole trick: an AI that keeps receipts, and finally writes down what it has been watching all along.
